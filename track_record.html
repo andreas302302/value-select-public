@@ -66,7 +66,7 @@ body{margin:0;background:var(--bg);font-family:'DM Sans',system-ui,-apple-system
     }
   });
   // Höhe an die einbindende Seite melden, damit der iframe ohne Leerraum passt
-  function melde(){parent.postMessage({vsTrackRecordHeight:document.documentElement.scrollHeight},"*");}
+  function melde(){parent.postMessage({vsTrackRecordHeight:Math.ceil(document.querySelector(".mer").getBoundingClientRect().height)+4},"*");}
   window.addEventListener("load",melde);window.addEventListener("resize",melde);setTimeout(melde,500);
 })();
 </script>
