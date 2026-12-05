@@ -1,10 +1,10 @@
 {
- "as_of": "2026-12-03",
+ "as_of": "2026-12-04",
  "benchmark": "SPY",
  "portfolio": {
   "since": "2026-04-10",
-  "s": -0.7,
-  "b": 9.3
+  "s": -0.2,
+  "b": 7.7
  },
  "rows": [
   {
@@ -23,10 +23,10 @@
    "ticker": "BKNG",
    "entry": 173.46,
    "target": 247.0,
-   "cur": 147.92,
-   "chg": -14.7,
-   "prog": -34.7,
-   "dist": 67.0,
+   "cur": 150.5,
+   "chg": -13.2,
+   "prog": -31.2,
+   "dist": 64.1,
    "note": "pre-split: $4,336.50"
   },
   {
@@ -45,10 +45,10 @@
    "ticker": "NVDA",
    "entry": 225.32,
    "target": 458.0,
-   "cur": 150.57,
-   "chg": -33.2,
-   "prog": -32.1,
-   "dist": 204.2
+   "cur": 138.81,
+   "chg": -38.4,
+   "prog": -37.2,
+   "dist": 229.9
   },
   {
    "issue": "03",
@@ -73,7 +73,7 @@
    "url": "https://www.accelith.com/the-quiet-layer-beneath-every-trade-issue-04-july-2026/",
    "upside": 62,
    "status": "intact",
-   "time": 13,
+   "time": 14,
    "targetReached": false,
    "closed": false,
    "sector": "Data Processing and Outsourced Services",
@@ -82,10 +82,10 @@
    "ticker": "BR",
    "entry": 140.93,
    "target": 229.0,
-   "cur": 178.93,
-   "chg": 27.0,
-   "prog": 43.1,
-   "dist": 28.0,
+   "cur": 180.62,
+   "chg": 28.2,
+   "prog": 45.1,
+   "dist": 26.8,
    "free": true
   },
   {
@@ -101,8 +101,8 @@
    "sector": "Consumer Defensive",
    "disclosed": false,
    "disclose": "Feb 2027",
-   "chg": 10,
-   "prog": 29
+   "chg": 12,
+   "prog": 35
   },
   {
    "issue": "06",
@@ -117,8 +117,8 @@
    "sector": "Technology",
    "disclosed": false,
    "disclose": "Mar 2027",
-   "chg": 25,
-   "prog": 65
+   "chg": 27,
+   "prog": 71
   },
   {
    "issue": "07",
@@ -127,14 +127,14 @@
    "url": "https://www.accelith.com/brand-strength-running-ahead-of-its-valuation-issue-07-october-2026/",
    "upside": 57,
    "status": "intact",
-   "time": 3,
+   "time": 4,
    "targetReached": false,
    "closed": false,
    "sector": "Consumer Cyclical",
    "disclosed": false,
    "disclose": "Apr 2027",
-   "chg": 1,
-   "prog": 1
+   "chg": 0,
+   "prog": 0
   },
   {
    "issue": "08",
@@ -149,8 +149,8 @@
    "sector": "Technology",
    "disclosed": false,
    "disclose": "May 2027",
-   "chg": 6,
-   "prog": 11
+   "chg": 9,
+   "prog": 16
   }
  ]
 }
