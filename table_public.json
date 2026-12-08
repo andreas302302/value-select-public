@@ -1,10 +1,10 @@
 {
- "as_of": "2026-12-04",
+ "as_of": "2026-12-07",
  "benchmark": "SPY",
  "portfolio": {
   "since": "2026-04-10",
-  "s": -0.2,
-  "b": 7.7
+  "s": -0.9,
+  "b": 6.7
  },
  "rows": [
   {
@@ -14,7 +14,7 @@
    "url": "https://www.accelith.com/the-platform-nobody-can-replicate-issue-02-june-2026/",
    "upside": 42,
    "status": "intact",
-   "time": 21,
+   "time": 22,
    "targetReached": false,
    "closed": false,
    "sector": "Online Travel",
@@ -23,10 +23,10 @@
    "ticker": "BKNG",
    "entry": 173.46,
    "target": 247.0,
-   "cur": 150.5,
-   "chg": -13.2,
-   "prog": -31.2,
-   "dist": 64.1,
+   "cur": 148.69,
+   "chg": -14.3,
+   "prog": -33.7,
+   "dist": 66.1,
    "note": "pre-split: $4,336.50"
   },
   {
@@ -36,7 +36,7 @@
    "url": "https://www.accelith.com/the-ecosystem-nobody-can-rewrite-issue-02-may-2026/",
    "upside": 103,
    "status": "intact",
-   "time": 18,
+   "time": 19,
    "targetReached": false,
    "closed": false,
    "sector": "Semiconductors",
@@ -45,10 +45,10 @@
    "ticker": "NVDA",
    "entry": 225.32,
    "target": 458.0,
-   "cur": 138.81,
-   "chg": -38.4,
-   "prog": -37.2,
-   "dist": 229.9
+   "cur": 130.87,
+   "chg": -41.9,
+   "prog": -40.6,
+   "dist": 250.0
   },
   {
    "issue": "03",
@@ -63,8 +63,8 @@
    "sector": "Industrials",
    "disclosed": false,
    "disclose": "Dec 2026",
-   "chg": 6,
-   "prog": 5
+   "chg": 8,
+   "prog": 6
   },
   {
    "issue": "04",
@@ -82,10 +82,10 @@
    "ticker": "BR",
    "entry": 140.93,
    "target": 229.0,
-   "cur": 180.62,
-   "chg": 28.2,
-   "prog": 45.1,
-   "dist": 26.8,
+   "cur": 186.75,
+   "chg": 32.5,
+   "prog": 52.0,
+   "dist": 22.6,
    "free": true
   },
   {
@@ -95,14 +95,14 @@
    "url": "https://www.accelith.com/the-shelf-nobody-else-can-stock-issue-05-august-2026/",
    "upside": 36,
    "status": "intact",
-   "time": 9,
+   "time": 10,
    "targetReached": false,
    "closed": false,
    "sector": "Consumer Defensive",
    "disclosed": false,
    "disclose": "Feb 2027",
    "chg": 12,
-   "prog": 35
+   "prog": 33
   },
   {
    "issue": "06",
@@ -118,7 +118,7 @@
    "disclosed": false,
    "disclose": "Mar 2027",
    "chg": 27,
-   "prog": 71
+   "prog": 72
   },
   {
    "issue": "07",
@@ -133,8 +133,8 @@
    "sector": "Consumer Cyclical",
    "disclosed": false,
    "disclose": "Apr 2027",
-   "chg": 0,
-   "prog": 0
+   "chg": -5,
+   "prog": -10
   },
   {
    "issue": "08",
@@ -143,14 +143,14 @@
    "url": "https://www.accelith.com/retained-insight-at-a-discounted-multiple-issue-08-november-2026/",
    "upside": 55,
    "status": "intact",
-   "time": 1,
+   "time": 2,
    "targetReached": false,
    "closed": false,
    "sector": "Technology",
    "disclosed": false,
    "disclose": "May 2027",
-   "chg": 9,
-   "prog": 16
+   "chg": 7,
+   "prog": 13
   }
  ]
 }
