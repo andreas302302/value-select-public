@@ -1,10 +1,10 @@
 {
- "as_of": "2026-12-07",
+ "as_of": "2026-12-08",
  "benchmark": "SPY",
  "portfolio": {
   "since": "2026-04-10",
-  "s": -0.9,
-  "b": 6.7
+  "s": 0.7,
+  "b": 7.1
  },
  "rows": [
   {
@@ -23,10 +23,10 @@
    "ticker": "BKNG",
    "entry": 173.46,
    "target": 247.0,
-   "cur": 148.69,
-   "chg": -14.3,
-   "prog": -33.7,
-   "dist": 66.1,
+   "cur": 151.32,
+   "chg": -12.8,
+   "prog": -30.1,
+   "dist": 63.2,
    "note": "pre-split: $4,336.50"
   },
   {
@@ -45,10 +45,10 @@
    "ticker": "NVDA",
    "entry": 225.32,
    "target": 458.0,
-   "cur": 130.87,
-   "chg": -41.9,
-   "prog": -40.6,
-   "dist": 250.0
+   "cur": 129.86,
+   "chg": -42.4,
+   "prog": -41.0,
+   "dist": 252.7
   },
   {
    "issue": "03",
@@ -63,8 +63,8 @@
    "sector": "Industrials",
    "disclosed": false,
    "disclose": "Dec 2026",
-   "chg": 8,
-   "prog": 6
+   "chg": 10,
+   "prog": 8
   },
   {
    "issue": "04",
@@ -82,10 +82,10 @@
    "ticker": "BR",
    "entry": 140.93,
    "target": 229.0,
-   "cur": 186.75,
-   "chg": 32.5,
-   "prog": 52.0,
-   "dist": 22.6,
+   "cur": 196.54,
+   "chg": 39.5,
+   "prog": 63.1,
+   "dist": 16.5,
    "free": true
   },
   {
@@ -101,8 +101,8 @@
    "sector": "Consumer Defensive",
    "disclosed": false,
    "disclose": "Feb 2027",
-   "chg": 12,
-   "prog": 33
+   "chg": 11,
+   "prog": 32
   },
   {
    "issue": "06",
@@ -117,8 +117,8 @@
    "sector": "Technology",
    "disclosed": false,
    "disclose": "Mar 2027",
-   "chg": 27,
-   "prog": 72
+   "chg": 29,
+   "prog": 77
   },
   {
    "issue": "07",
@@ -133,7 +133,7 @@
    "sector": "Consumer Cyclical",
    "disclosed": false,
    "disclose": "Apr 2027",
-   "chg": -5,
+   "chg": -6,
    "prog": -10
   },
   {
@@ -149,8 +149,8 @@
    "sector": "Technology",
    "disclosed": false,
    "disclose": "May 2027",
-   "chg": 7,
-   "prog": 13
+   "chg": 10,
+   "prog": 17
   }
  ]
 }
