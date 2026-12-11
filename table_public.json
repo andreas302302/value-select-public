@@ -1,10 +1,10 @@
 {
- "as_of": "2026-12-09",
+ "as_of": "2026-12-10",
  "benchmark": "SPY",
  "portfolio": {
   "since": "2026-04-10",
-  "s": 3.6,
-  "b": 7.2
+  "s": 1.4,
+  "b": 4.1
  },
  "rows": [
   {
@@ -23,10 +23,10 @@
    "ticker": "BKNG",
    "entry": 173.46,
    "target": 247.0,
-   "cur": 155.42,
-   "chg": -10.4,
-   "prog": -24.5,
-   "dist": 58.9,
+   "cur": 151.58,
+   "chg": -12.6,
+   "prog": -29.8,
+   "dist": 63.0,
    "note": "pre-split: $4,336.50"
   },
   {
@@ -45,10 +45,10 @@
    "ticker": "NVDA",
    "entry": 225.32,
    "target": 458.0,
-   "cur": 132.82,
-   "chg": -41.1,
-   "prog": -39.8,
-   "dist": 244.8
+   "cur": 125.57,
+   "chg": -44.3,
+   "prog": -42.9,
+   "dist": 264.7
   },
   {
    "issue": "03",
@@ -82,10 +82,10 @@
    "ticker": "BR",
    "entry": 140.93,
    "target": 229.0,
-   "cur": 196.15,
-   "chg": 39.2,
-   "prog": 62.7,
-   "dist": 16.7,
+   "cur": 194.54,
+   "chg": 38.0,
+   "prog": 60.9,
+   "dist": 17.7,
    "free": true
   },
   {
@@ -101,8 +101,8 @@
    "sector": "Consumer Defensive",
    "disclosed": false,
    "disclose": "Feb 2027",
-   "chg": 11,
-   "prog": 30
+   "chg": 9,
+   "prog": 25
   },
   {
    "issue": "06",
@@ -111,14 +111,14 @@
    "url": "https://www.accelith.com/the-contracts-that-outlast-the-cycle-issue-06-september-2026/",
    "upside": 38,
    "status": "intact",
-   "time": 6,
+   "time": 7,
    "targetReached": false,
    "closed": false,
    "sector": "Technology",
    "disclosed": false,
    "disclose": "Mar 2027",
-   "chg": 29,
-   "prog": 76
+   "chg": 27,
+   "prog": 70
   },
   {
    "issue": "07",
@@ -133,8 +133,8 @@
    "sector": "Consumer Cyclical",
    "disclosed": false,
    "disclose": "Apr 2027",
-   "chg": -2,
-   "prog": -4
+   "chg": -7,
+   "prog": -13
   },
   {
    "issue": "08",
@@ -149,8 +149,8 @@
    "sector": "Technology",
    "disclosed": false,
    "disclose": "May 2027",
-   "chg": 6,
-   "prog": 12
+   "chg": 4,
+   "prog": 7
   }
  ]
 }
