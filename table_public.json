@@ -1,10 +1,10 @@
 {
- "as_of": "2026-12-11",
+ "as_of": "2026-12-14",
  "benchmark": "SPY",
  "portfolio": {
   "since": "2026-04-10",
-  "s": 2.2,
-  "b": 4.3
+  "s": 1.7,
+  "b": 3.2
  },
  "rows": [
   {
@@ -23,10 +23,10 @@
    "ticker": "BKNG",
    "entry": 173.46,
    "target": 247.0,
-   "cur": 155.47,
-   "chg": -10.4,
-   "prog": -24.5,
-   "dist": 58.9,
+   "cur": 151.4,
+   "chg": -12.7,
+   "prog": -30.0,
+   "dist": 63.1,
    "note": "pre-split: $4,336.50"
   },
   {
@@ -45,10 +45,10 @@
    "ticker": "NVDA",
    "entry": 225.32,
    "target": 458.0,
-   "cur": 127.53,
-   "chg": -43.4,
-   "prog": -42.0,
-   "dist": 259.1
+   "cur": 123.62,
+   "chg": -45.1,
+   "prog": -43.7,
+   "dist": 270.5
   },
   {
    "issue": "03",
@@ -57,14 +57,19 @@
    "url": "https://www.accelith.com/the-engine-nobody-can-bypass-issue-03-june-2026/",
    "upside": 121,
    "status": "under observation",
-   "time": 16,
+   "time": 17,
    "targetReached": false,
    "closed": false,
-   "sector": "Industrials",
-   "disclosed": false,
-   "disclose": "Dec 2026",
-   "chg": 34,
-   "prog": 28
+   "sector": "Aerospace and Defense",
+   "disclosed": true,
+   "company": "Melrose Industries PLC",
+   "ticker": "MLSPF",
+   "entry": 6.47,
+   "target": 14.31,
+   "cur": 9.1,
+   "chg": 40.6,
+   "prog": 33.5,
+   "dist": 57.3
   },
   {
    "issue": "04",
@@ -82,10 +87,10 @@
    "ticker": "BR",
    "entry": 140.93,
    "target": 229.0,
-   "cur": 196.97,
-   "chg": 39.8,
-   "prog": 63.6,
-   "dist": 16.3,
+   "cur": 193.83,
+   "chg": 37.5,
+   "prog": 60.1,
+   "dist": 18.1,
    "free": true
   },
   {
@@ -101,8 +106,8 @@
    "sector": "Consumer Defensive",
    "disclosed": false,
    "disclose": "Feb 2027",
-   "chg": 10,
-   "prog": 27
+   "chg": 7,
+   "prog": 19
   },
   {
    "issue": "06",
@@ -117,8 +122,8 @@
    "sector": "Technology",
    "disclosed": false,
    "disclose": "Mar 2027",
-   "chg": 25,
-   "prog": 66
+   "chg": 24,
+   "prog": 64
   },
   {
    "issue": "07",
@@ -133,8 +138,8 @@
    "sector": "Consumer Cyclical",
    "disclosed": false,
    "disclose": "Apr 2027",
-   "chg": -6,
-   "prog": -10
+   "chg": -5,
+   "prog": -9
   },
   {
    "issue": "08",
@@ -149,8 +154,8 @@
    "sector": "Technology",
    "disclosed": false,
    "disclose": "May 2027",
-   "chg": 3,
-   "prog": 5
+   "chg": 1,
+   "prog": 2
   }
  ]
 }
