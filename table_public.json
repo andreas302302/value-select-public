@@ -1,10 +1,10 @@
 {
- "as_of": "2026-12-14",
+ "as_of": "2026-12-15",
  "benchmark": "SPY",
  "portfolio": {
   "since": "2026-04-10",
-  "s": 1.7,
-  "b": 3.2
+  "s": -0.4,
+  "b": 1.9
  },
  "rows": [
   {
@@ -23,10 +23,10 @@
    "ticker": "BKNG",
    "entry": 173.46,
    "target": 247.0,
-   "cur": 151.4,
-   "chg": -12.7,
-   "prog": -30.0,
-   "dist": 63.1,
+   "cur": 146.51,
+   "chg": -15.5,
+   "prog": -36.6,
+   "dist": 68.6,
    "note": "pre-split: $4,336.50"
   },
   {
@@ -45,10 +45,10 @@
    "ticker": "NVDA",
    "entry": 225.32,
    "target": 458.0,
-   "cur": 123.62,
-   "chg": -45.1,
-   "prog": -43.7,
-   "dist": 270.5
+   "cur": 119.22,
+   "chg": -47.1,
+   "prog": -45.6,
+   "dist": 284.2
   },
   {
    "issue": "03",
@@ -66,10 +66,10 @@
    "ticker": "MLSPF",
    "entry": 6.47,
    "target": 14.31,
-   "cur": 9.1,
-   "chg": 40.6,
-   "prog": 33.5,
-   "dist": 57.3
+   "cur": 8.9,
+   "chg": 37.6,
+   "prog": 31.0,
+   "dist": 60.8
   },
   {
    "issue": "04",
@@ -78,7 +78,7 @@
    "url": "https://www.accelith.com/the-quiet-layer-beneath-every-trade-issue-04-july-2026/",
    "upside": 62,
    "status": "intact",
-   "time": 14,
+   "time": 15,
    "targetReached": false,
    "closed": false,
    "sector": "Data Processing and Outsourced Services",
@@ -87,10 +87,10 @@
    "ticker": "BR",
    "entry": 140.93,
    "target": 229.0,
-   "cur": 193.83,
-   "chg": 37.5,
-   "prog": 60.1,
-   "dist": 18.1,
+   "cur": 190.25,
+   "chg": 35.0,
+   "prog": 56.0,
+   "dist": 20.4,
    "free": true
   },
   {
@@ -107,7 +107,7 @@
    "disclosed": false,
    "disclose": "Feb 2027",
    "chg": 7,
-   "prog": 19
+   "prog": 21
   },
   {
    "issue": "06",
@@ -123,7 +123,7 @@
    "disclosed": false,
    "disclose": "Mar 2027",
    "chg": 24,
-   "prog": 64
+   "prog": 63
   },
   {
    "issue": "07",
@@ -132,14 +132,14 @@
    "url": "https://www.accelith.com/brand-strength-running-ahead-of-its-valuation-issue-07-october-2026/",
    "upside": 57,
    "status": "intact",
-   "time": 4,
+   "time": 5,
    "targetReached": false,
    "closed": false,
    "sector": "Consumer Cyclical",
    "disclosed": false,
    "disclose": "Apr 2027",
-   "chg": -5,
-   "prog": -9
+   "chg": -9,
+   "prog": -16
   },
   {
    "issue": "08",
@@ -154,8 +154,8 @@
    "sector": "Technology",
    "disclosed": false,
    "disclose": "May 2027",
-   "chg": 1,
-   "prog": 2
+   "chg": -3,
+   "prog": -6
   }
  ]
 }
