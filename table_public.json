@@ -1,10 +1,10 @@
 {
- "as_of": "2026-12-15",
+ "as_of": "2026-12-16",
  "benchmark": "SPY",
  "portfolio": {
   "since": "2026-04-10",
-  "s": -0.4,
-  "b": 1.9
+  "s": -0.5,
+  "b": 3.0
  },
  "rows": [
   {
@@ -14,7 +14,7 @@
    "url": "https://www.accelith.com/the-platform-nobody-can-replicate-issue-02-june-2026/",
    "upside": 42,
    "status": "intact",
-   "time": 22,
+   "time": 23,
    "targetReached": false,
    "closed": false,
    "sector": "Online Travel",
@@ -23,10 +23,10 @@
    "ticker": "BKNG",
    "entry": 173.46,
    "target": 247.0,
-   "cur": 146.51,
-   "chg": -15.5,
-   "prog": -36.6,
-   "dist": 68.6,
+   "cur": 146.09,
+   "chg": -15.8,
+   "prog": -37.2,
+   "dist": 69.1,
    "note": "pre-split: $4,336.50"
   },
   {
@@ -45,10 +45,10 @@
    "ticker": "NVDA",
    "entry": 225.32,
    "target": 458.0,
-   "cur": 119.22,
-   "chg": -47.1,
-   "prog": -45.6,
-   "dist": 284.2
+   "cur": 123.28,
+   "chg": -45.3,
+   "prog": -43.9,
+   "dist": 271.5
   },
   {
    "issue": "03",
@@ -66,10 +66,10 @@
    "ticker": "MLSPF",
    "entry": 6.47,
    "target": 14.31,
-   "cur": 8.9,
-   "chg": 37.6,
-   "prog": 31.0,
-   "dist": 60.8
+   "cur": 8.79,
+   "chg": 35.9,
+   "prog": 29.6,
+   "dist": 62.8
   },
   {
    "issue": "04",
@@ -87,10 +87,10 @@
    "ticker": "BR",
    "entry": 140.93,
    "target": 229.0,
-   "cur": 190.25,
-   "chg": 35.0,
-   "prog": 56.0,
-   "dist": 20.4,
+   "cur": 191.15,
+   "chg": 35.6,
+   "prog": 57.0,
+   "dist": 19.8,
    "free": true
   },
   {
@@ -100,14 +100,14 @@
    "url": "https://www.accelith.com/the-shelf-nobody-else-can-stock-issue-05-august-2026/",
    "upside": 36,
    "status": "intact",
-   "time": 10,
+   "time": 11,
    "targetReached": false,
    "closed": false,
    "sector": "Consumer Defensive",
    "disclosed": false,
    "disclose": "Feb 2027",
-   "chg": 7,
-   "prog": 21
+   "chg": 5,
+   "prog": 15
   },
   {
    "issue": "06",
@@ -122,8 +122,8 @@
    "sector": "Technology",
    "disclosed": false,
    "disclose": "Mar 2027",
-   "chg": 24,
-   "prog": 63
+   "chg": 22,
+   "prog": 57
   },
   {
    "issue": "07",
@@ -138,8 +138,8 @@
    "sector": "Consumer Cyclical",
    "disclosed": false,
    "disclose": "Apr 2027",
-   "chg": -9,
-   "prog": -16
+   "chg": -8,
+   "prog": -14
   },
   {
    "issue": "08",
@@ -154,8 +154,8 @@
    "sector": "Technology",
    "disclosed": false,
    "disclose": "May 2027",
-   "chg": -3,
-   "prog": -6
+   "chg": -1,
+   "prog": -2
   }
  ]
 }
