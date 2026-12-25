@@ -1,10 +1,10 @@
 {
- "as_of": "2026-12-23",
+ "as_of": "2026-12-24",
  "benchmark": "SPY",
  "portfolio": {
   "since": "2026-04-10",
-  "s": 1.7,
-  "b": 9.0
+  "s": 2.2,
+  "b": 9.9
  },
  "rows": [
   {
@@ -23,10 +23,10 @@
    "ticker": "BKNG",
    "entry": 173.46,
    "target": 247.0,
-   "cur": 151.22,
-   "chg": -12.8,
-   "prog": -30.2,
-   "dist": 63.3,
+   "cur": 153.0,
+   "chg": -11.8,
+   "prog": -27.8,
+   "dist": 61.4,
    "note": "pre-split: $4,336.50"
   },
   {
@@ -45,10 +45,10 @@
    "ticker": "NVDA",
    "entry": 225.32,
    "target": 458.0,
-   "cur": 140.81,
-   "chg": -37.5,
-   "prog": -36.3,
-   "dist": 225.3
+   "cur": 141.83,
+   "chg": -37.1,
+   "prog": -35.9,
+   "dist": 222.9
   },
   {
    "issue": "03",
@@ -57,7 +57,7 @@
    "url": "https://www.accelith.com/the-engine-nobody-can-bypass-issue-03-june-2026/",
    "upside": 121,
    "status": "under observation",
-   "time": 17,
+   "time": 18,
    "targetReached": false,
    "closed": false,
    "sector": "Aerospace and Defense",
@@ -66,10 +66,10 @@
    "ticker": "MLSPF",
    "entry": 6.47,
    "target": 14.31,
-   "cur": 8.99,
-   "chg": 38.9,
-   "prog": 32.1,
-   "dist": 59.2
+   "cur": 8.72,
+   "chg": 34.8,
+   "prog": 28.7,
+   "dist": 64.1
   },
   {
    "issue": "04",
@@ -87,10 +87,10 @@
    "ticker": "BR",
    "entry": 140.93,
    "target": 229.0,
-   "cur": 196.99,
-   "chg": 39.8,
-   "prog": 63.7,
-   "dist": 16.2,
+   "cur": 198.3,
+   "chg": 40.7,
+   "prog": 65.1,
+   "dist": 15.5,
    "free": true
   },
   {
@@ -106,8 +106,8 @@
    "sector": "Consumer Defensive",
    "disclosed": false,
    "disclose": "Feb 2027",
-   "chg": 3,
-   "prog": 8
+   "chg": 2,
+   "prog": 6
   },
   {
    "issue": "06",
@@ -122,8 +122,8 @@
    "sector": "Technology",
    "disclosed": false,
    "disclose": "Mar 2027",
-   "chg": 25,
-   "prog": 65
+   "chg": 27,
+   "prog": 71
   },
   {
    "issue": "07",
@@ -138,8 +138,8 @@
    "sector": "Consumer Cyclical",
    "disclosed": false,
    "disclose": "Apr 2027",
-   "chg": -6,
-   "prog": -11
+   "chg": -5,
+   "prog": -9
   },
   {
    "issue": "08",
@@ -154,8 +154,8 @@
    "sector": "Technology",
    "disclosed": false,
    "disclose": "May 2027",
-   "chg": -2,
-   "prog": -3
+   "chg": 0,
+   "prog": 1
   }
  ]
 }
