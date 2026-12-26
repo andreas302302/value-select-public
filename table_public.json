@@ -3,7 +3,7 @@
  "benchmark": "SPY",
  "portfolio": {
   "since": "2026-04-10",
-  "s": 2.2,
+  "s": 2.9,
   "b": 9.9
  },
  "rows": [
@@ -66,10 +66,10 @@
    "ticker": "MLSPF",
    "entry": 6.47,
    "target": 14.31,
-   "cur": 8.72,
-   "chg": 34.8,
-   "prog": 28.7,
-   "dist": 64.1
+   "cur": 9.11,
+   "chg": 40.8,
+   "prog": 33.7,
+   "dist": 57.1
   },
   {
    "issue": "04",
