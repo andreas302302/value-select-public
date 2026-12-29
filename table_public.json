@@ -1,10 +1,10 @@
 {
- "as_of": "2026-12-24",
+ "as_of": "2026-12-28",
  "benchmark": "SPY",
  "portfolio": {
   "since": "2026-04-10",
-  "s": 2.9,
-  "b": 9.9
+  "s": 2.2,
+  "b": 9.6
  },
  "rows": [
   {
@@ -14,7 +14,7 @@
    "url": "https://www.accelith.com/the-platform-nobody-can-replicate-issue-02-june-2026/",
    "upside": 42,
    "status": "intact",
-   "time": 23,
+   "time": 24,
    "targetReached": false,
    "closed": false,
    "sector": "Online Travel",
@@ -23,10 +23,10 @@
    "ticker": "BKNG",
    "entry": 173.46,
    "target": 247.0,
-   "cur": 153.0,
-   "chg": -11.8,
-   "prog": -27.8,
-   "dist": 61.4,
+   "cur": 151.58,
+   "chg": -12.6,
+   "prog": -29.8,
+   "dist": 63.0,
    "note": "pre-split: $4,336.50"
   },
   {
@@ -45,8 +45,8 @@
    "ticker": "NVDA",
    "entry": 225.32,
    "target": 458.0,
-   "cur": 141.83,
-   "chg": -37.1,
+   "cur": 141.85,
+   "chg": -37.0,
    "prog": -35.9,
    "dist": 222.9
   },
@@ -66,10 +66,10 @@
    "ticker": "MLSPF",
    "entry": 6.47,
    "target": 14.31,
-   "cur": 9.11,
-   "chg": 40.8,
-   "prog": 33.7,
-   "dist": 57.1
+   "cur": 9.18,
+   "chg": 41.9,
+   "prog": 34.6,
+   "dist": 55.9
   },
   {
    "issue": "04",
@@ -78,7 +78,7 @@
    "url": "https://www.accelith.com/the-quiet-layer-beneath-every-trade-issue-04-july-2026/",
    "upside": 62,
    "status": "intact",
-   "time": 15,
+   "time": 16,
    "targetReached": false,
    "closed": false,
    "sector": "Data Processing and Outsourced Services",
@@ -87,10 +87,10 @@
    "ticker": "BR",
    "entry": 140.93,
    "target": 229.0,
-   "cur": 198.3,
-   "chg": 40.7,
-   "prog": 65.1,
-   "dist": 15.5,
+   "cur": 197.42,
+   "chg": 40.1,
+   "prog": 64.1,
+   "dist": 16.0,
    "free": true
   },
   {
@@ -100,14 +100,14 @@
    "url": "https://www.accelith.com/the-shelf-nobody-else-can-stock-issue-05-august-2026/",
    "upside": 36,
    "status": "intact",
-   "time": 11,
+   "time": 12,
    "targetReached": false,
    "closed": false,
    "sector": "Consumer Defensive",
    "disclosed": false,
    "disclose": "Feb 2027",
-   "chg": 2,
-   "prog": 6
+   "chg": 0,
+   "prog": 0
   },
   {
    "issue": "06",
@@ -123,7 +123,7 @@
    "disclosed": false,
    "disclose": "Mar 2027",
    "chg": 27,
-   "prog": 71
+   "prog": 70
   },
   {
    "issue": "07",
@@ -132,14 +132,14 @@
    "url": "https://www.accelith.com/brand-strength-running-ahead-of-its-valuation-issue-07-october-2026/",
    "upside": 57,
    "status": "intact",
-   "time": 5,
+   "time": 6,
    "targetReached": false,
    "closed": false,
    "sector": "Consumer Cyclical",
    "disclosed": false,
    "disclose": "Apr 2027",
-   "chg": -5,
-   "prog": -9
+   "chg": -7,
+   "prog": -12
   },
   {
    "issue": "08",
@@ -155,7 +155,7 @@
    "disclosed": false,
    "disclose": "May 2027",
    "chg": 0,
-   "prog": 1
+   "prog": 0
   }
  ]
 }
