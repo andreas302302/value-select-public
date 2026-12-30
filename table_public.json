@@ -1,10 +1,10 @@
 {
- "as_of": "2026-12-28",
+ "as_of": "2026-12-29",
  "benchmark": "SPY",
  "portfolio": {
   "since": "2026-04-10",
-  "s": 2.2,
-  "b": 9.6
+  "s": 1.9,
+  "b": 9.3
  },
  "rows": [
   {
@@ -23,10 +23,10 @@
    "ticker": "BKNG",
    "entry": 173.46,
    "target": 247.0,
-   "cur": 151.58,
-   "chg": -12.6,
-   "prog": -29.8,
-   "dist": 63.0,
+   "cur": 149.19,
+   "chg": -14.0,
+   "prog": -33.0,
+   "dist": 65.6,
    "note": "pre-split: $4,336.50"
   },
   {
@@ -36,7 +36,7 @@
    "url": "https://www.accelith.com/the-ecosystem-nobody-can-rewrite-issue-02-may-2026/",
    "upside": 103,
    "status": "intact",
-   "time": 20,
+   "time": 21,
    "targetReached": false,
    "closed": false,
    "sector": "Semiconductors",
@@ -45,10 +45,10 @@
    "ticker": "NVDA",
    "entry": 225.32,
    "target": 458.0,
-   "cur": 141.85,
-   "chg": -37.0,
-   "prog": -35.9,
-   "dist": 222.9
+   "cur": 140.11,
+   "chg": -37.8,
+   "prog": -36.6,
+   "dist": 226.9
   },
   {
    "issue": "03",
@@ -66,10 +66,10 @@
    "ticker": "MLSPF",
    "entry": 6.47,
    "target": 14.31,
-   "cur": 9.18,
-   "chg": 41.9,
-   "prog": 34.6,
-   "dist": 55.9
+   "cur": 8.96,
+   "chg": 38.5,
+   "prog": 31.8,
+   "dist": 59.7
   },
   {
    "issue": "04",
@@ -87,10 +87,10 @@
    "ticker": "BR",
    "entry": 140.93,
    "target": 229.0,
-   "cur": 197.42,
-   "chg": 40.1,
-   "prog": 64.1,
-   "dist": 16.0,
+   "cur": 198.06,
+   "chg": 40.5,
+   "prog": 64.9,
+   "dist": 15.6,
    "free": true
   },
   {
@@ -106,8 +106,8 @@
    "sector": "Consumer Defensive",
    "disclosed": false,
    "disclose": "Feb 2027",
-   "chg": 0,
-   "prog": 0
+   "chg": 1,
+   "prog": 2
   },
   {
    "issue": "06",
@@ -122,8 +122,8 @@
    "sector": "Technology",
    "disclosed": false,
    "disclose": "Mar 2027",
-   "chg": 27,
-   "prog": 70
+   "chg": 28,
+   "prog": 73
   },
   {
    "issue": "07",
@@ -138,8 +138,8 @@
    "sector": "Consumer Cyclical",
    "disclosed": false,
    "disclose": "Apr 2027",
-   "chg": -7,
-   "prog": -12
+   "chg": -8,
+   "prog": -14
   },
   {
    "issue": "08",
@@ -148,14 +148,14 @@
    "url": "https://www.accelith.com/retained-insight-at-a-discounted-multiple-issue-08-november-2026/",
    "upside": 55,
    "status": "intact",
-   "time": 3,
+   "time": 4,
    "targetReached": false,
    "closed": false,
    "sector": "Technology",
    "disclosed": false,
    "disclose": "May 2027",
-   "chg": 0,
-   "prog": 0
+   "chg": 1,
+   "prog": 3
   }
  ]
 }
