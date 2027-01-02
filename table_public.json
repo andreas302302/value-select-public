@@ -3,7 +3,7 @@
  "benchmark": "SPY",
  "portfolio": {
   "since": "2026-04-10",
-  "s": -0.3,
+  "s": 0.4,
   "b": 7.4
  },
  "rows": [
@@ -66,10 +66,10 @@
    "ticker": "MLSPF",
    "entry": 6.47,
    "target": 14.31,
-   "cur": 8.63,
-   "chg": 33.4,
-   "prog": 27.6,
-   "dist": 65.8
+   "cur": 9.01,
+   "chg": 39.3,
+   "prog": 32.4,
+   "dist": 58.8
   },
   {
    "issue": "04",
@@ -116,7 +116,7 @@
    "url": "https://www.accelith.com/the-contracts-that-outlast-the-cycle-issue-06-september-2026/",
    "upside": 38,
    "status": "intact",
-   "time": 8,
+   "time": 9,
    "targetReached": false,
    "closed": false,
    "sector": "Technology",
